@@ -1,0 +1,8 @@
+{
+  "name": "Học Tiếng Anh và Tiếng Trung AI",
+  "description": "Nền tảng học tiếng Anh và tiếng Trung cá nhân hóa, khoa học, hiệu quả theo lộ trình cá nhân với các bài tập tương tác được hỗ trợ bởi AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
